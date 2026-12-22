@@ -6,6 +6,23 @@ Ideal para quem quer estudar arquitetura de game engines, criar protótipos ráp
 
 ---
 
+## 🚀 Como rodar
+
+Você precisa ter o **Python 3** e o **Git** instalados.
+
+```bash
+git clone https://github.com/miggueldev/MiniPyGE.git
+cd MiniPyGE
+pip install pygame
+python -m examples.test_scenes
+```
+
+Execute o último comando a partir da pasta raiz do projeto, para que os assets sejam encontrados.
+
+Ele abre um menu com as cenas de teste. Clique em uma delas para entrar. Para voltar ao menu, feche a janela e rode o comando novamente.
+
+---
+
 ## 📦 Recursos Principais
 
 ### 🔹 Sistema de Entidades (ECS simples)
