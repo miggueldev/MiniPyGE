@@ -25,8 +25,8 @@ Ele abre um menu com as cenas de teste. Clique em uma delas para entrar. Para vo
 
 ## 📦 Recursos Principais
 
-### 🔹 Sistema de Entidades (ECS simples)
-- `Entity` com posição, tamanho, física, rendering, hitbox e eventos.
+### 🔹 Sistema de Entidades
+- `Entity` com posição, tamanho, física, renderização e hitbox.
 - `EntityManager` para organizar, atualizar e desenhar por layers.
 - Tags para filtragem rápida de entidades.
 
@@ -55,5 +55,7 @@ Carregamento fácil com caching automático:
 - Sons  
 - Música  
 - Fontes  
+
+A música é carregada e tocada com `play_music()`.
 
 ---
